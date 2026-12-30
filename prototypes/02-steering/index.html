@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Steering toy</title>
+<meta name="claude:search" content="A small 3D skateboarding test. A grey figure rolls around an empty skate park by itself and you steer with one thumb or the arrow keys. Three ready-made feels, tight, smooth and heavy, plus sliders for speed, turn, weight, lean and camera. A blue line shows the path of the board. No score and no stunts yet.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root { color-scheme: light; --ground: #dedbd5; --ink: #211e1b; --soft: #5b554e; --line: #a8a299; --blue: #1f3dff; }
+* { box-sizing: border-box; min-width: 0; }
+html, body { height: 100%; }
+body { margin: 0; height: 100dvh; position: relative; background: var(--ground); color: var(--ink); font: 16px/1.35 system-ui, sans-serif; overflow: hidden; -webkit-user-select: none; user-select: none; }
+#view { position: absolute; inset: 0; touch-action: none; }
+#view canvas { display: block; position: absolute; inset: 0; }
+#top { position: absolute; inset: 0 0 auto; padding: 12px 14px 0; display: grid; gap: 10px; pointer-events: none; }
+#top > * { pointer-events: auto; }
+h1 { margin: 0; font-size: 20px; line-height: 1.15; font-weight: 700; letter-spacing: -.01em; text-wrap: balance; pointer-events: none; }
+button { font: inherit; color: inherit; background: var(--ground); border: 1px solid var(--line); border-radius: 8px; min-height: 44px; padding: 6px 10px; cursor: pointer; touch-action: manipulation; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+#feels { display: grid; grid-template-columns: repeat(3, 1fr) auto; gap: 8px; }
+#feels button { font-weight: 600; padding: 6px 4px; } #feels #adjust { padding: 6px 12px; }
+[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; }
+#adjust[aria-expanded=true] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+#panel { background: var(--ground); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px 12px; display: grid; gap: 4px; max-height: calc(100dvh - 250px); overflow-y: auto; }
+#panel[hidden] { display: none; }
+label { display: grid; grid-template-columns: 1fr auto; column-gap: 8px; font-size: 14px; font-weight: 600; }
+label small { font-size: 13px; font-weight: 400; color: var(--soft); }
+label output { font-weight: 400; font-variant-numeric: tabular-nums; }
+label input { grid-column: 1 / -1; width: 100%; height: 28px; margin: 0; accent-color: var(--blue); }
+.row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 6px; font-size: 14px; }
+#copy { grid-column: 1 / -1; background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 700; }
+#said { font-size: 13px; color: var(--soft); overflow-wrap: anywhere; -webkit-user-select: text; user-select: text; margin: 6px 0 0; }
+#said:empty { display: none; }
+#hint { position: absolute; left: 50%; translate: -50%; width: max-content; max-width: calc(100% - 32px); bottom: calc(26px + env(safe-area-inset-bottom)); padding: 8px 14px; border-radius: 8px; background: var(--ground); text-align: center; font-size: 17px; font-weight: 600; pointer-events: none; transition: opacity .4s; text-wrap: balance; }
+#hint.gone { opacity: 0; }
+#thumb { position: absolute; left: 0; top: 0; width: 164px; height: 44px; margin: -22px 0 0 -82px; border: 2px solid var(--blue); border-radius: 22px; pointer-events: none; opacity: .75; }
+#thumb[hidden] { display: none; }
+#thumb i { position: absolute; left: 50%; top: 50%; width: 32px; height: 32px; margin: -16px; border-radius: 50%; background: var(--blue); }
+@media (min-width: 800px) { #top { width: 340px; padding: 22px 0 0 24px; } h1 { font-size: 28px; } #panel { max-height: calc(100dvh - 190px); } }
+@media (max-height: 480px) { h1 { display: none; } #panel { max-height: calc(100dvh - 90px); } #top { max-width: 420px; } }
+</style>
+</head>
+<body>
+<div id="view"></div>
+<div id="top">
+  <h1>Does it feel good just to roll around?</h1>
+  <div id="feels" role="group" aria-label="Feel"><button id="adjust" aria-expanded="false" aria-controls="panel">Adjust</button></div>
+  <div id="panel" hidden>
+    <div id="sliders"></div>
+    <div class="row"><button id="line" aria-pressed="true">Show path</button><button id="restart">Back to start</button><button id="copy">Copy my numbers</button></div>
+    <p id="said" role="status"></p>
+  </div>
+</div>
+<div id="hint">Loading</div>
+<div id="thumb" hidden><i></i></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
