@@ -58,6 +58,10 @@ there 100 times out of 100. On the ramp it stayed a matter of luck however often
 
 5. The page was then built around the same test, with a close view, slow motion and a button that repeats the 100 runs.
 
+6. After playing, the owner asked two things: why test three shapes when the capsule was already the likely answer, and
+   whether the grey figure is how the skater will look. It is not; it is a stand-in made of simple shapes. The owner set
+   the goal: the same level as Shopify's skate game.
+
 **Play it:** run any small web server in `prototypes/01-capsule`. The owner's private link is in Notion.
 **Check it:** `node check.mjs` in the same folder prints all the numbers above.
 
@@ -76,12 +80,16 @@ there 100 times out of 100. On the ramp it stayed a matter of luck however often
 | 12 | Toys open from a plain link (raw.githack.com) | Replaced by 13 |
 | 13 | Toys open as private Claude artifacts | Decided |
 | 14 | The skater's stand-in is a capsule that is held upright | Proposed |
+| 15 | Shopify's skate game is the quality bar | Decided |
 
 ## What we learned
 
 - The guess was partly right. The box does catch at the ramp, but only about one time in three. The small bump is worse.
 - "The ball rolls away" was wrong. A ball as tall as the skater is also as wide as the skater is tall, so it does not fit
   through a gap a skater would.
+- We could have started with the capsule. It is a common choice, and Shopify used it too. The test was for learning, and
+  it left us with a size, the "held upright" rule and a way to count 100 runs. From here on, take the known answer when
+  there is one, and test only what nobody can tell us: does it feel good, is it fun?
 - A shape that works most of the time is worse than one that never works: a player would blame the game.
 
 **New words**
@@ -90,6 +98,11 @@ there 100 times out of 100. On the ramp it stayed a matter of luck however often
 - **Contact normal:** the direction in which a surface pushes back when something hits it. It is the orange arrow.
 
 ## Keep for later
+
+- How Shopify made its skaters, from search summaries of [their write-up](https://shopify.engineering/bfcm-skate-game),
+  which could not be opened from here: one artist modelled and animated all characters by hand. Code then adds leaning and
+  crouching and adjusts the limbs. Head, top, bottom and shoes are joined into one model while the game runs. A simple
+  cartoon shader and a slightly wobbly outline give the hand-drawn look.
 
 - The push is steady even in the air. Real pushing should only work on the ground.
 - The shapes only drag on the ground when they are loose. That amount is chosen, not measured.

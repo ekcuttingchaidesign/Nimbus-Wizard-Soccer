@@ -130,3 +130,14 @@ Status is one of: decided, proposed, rejected, replaced.
   too wide for the gate. See [Episode 3](episodes/03-capsule-toy.md).
 - **Reopen if:** the steering or jump toy feels wrong because of the shape, for example when landing on an edge.
 - **Idea:** the owner brought up the capsule after reading about it. **Decided by:** open.
+
+## 15. Shopify's skate game is the quality bar
+
+- **Date / status:** 30 Dec 2026, decided
+- **Pick:** the finished game should look and feel as good as Shopify's skate game. The size stays as on the concept page:
+  1 park and 2 skaters.
+- **Why:** the owner wants this to be a clear step up from Hitman Cricket.
+- **Watch out for:** Shopify had about 3 months and 6 to 7 people, one of them a 3D artist who made every character and
+  animation. We have no 3D artist yet. Who makes our skaters is open, and it is the biggest risk to this goal.
+- **When it is tested:** in the vertical slice, on one skater and one corner of the park.
+- **Idea:** Owner. **Decided by:** Owner.

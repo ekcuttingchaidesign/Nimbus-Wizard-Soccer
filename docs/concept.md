@@ -23,6 +23,11 @@ Skate through a park, build up points with stunts, and turn them into a score by
 
 ![One run](media/02-one-run.png)
 
+## How good it should look and feel
+
+The same level as [Shopify's skate game](https://shopify.engineering/bfcm-skate-game), in a much smaller park. This is
+about quality, not about copying their style.
+
 ## In the first version
 
 - 1 park, 3 hoops, 6 stunts
@@ -37,7 +42,7 @@ Skate through a park, build up points with stunts, and turn them into a score by
 
 ## Not decided yet
 
-- **Art style.** Nothing is chosen. The yellow cartoon look in our diagrams and the first demo is only for explaining.
+- **Art style.** Nothing is chosen. The grey figure in the toys is only a stand-in. The yellow cartoon look in our diagrams and the first demo is only for explaining.
 - The name
 - Controls (one thumb is the first thing to try)
 - Every number on this page, until it has been played
