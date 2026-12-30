@@ -58,7 +58,16 @@ Status is one of: decided, proposed, rejected, replaced.
 - **Pick:** TypeScript, Vite and three.js for the game, Rapier for collisions and the loose ball, our own code for skating feel and shot aim, Blender to glTF for models and animation, Vercel plus Upstash Redis for leaderboards later.
 - **Alternatives for the engine:** Unity, Godot, PlayCanvas, Babylon.js
 - **Alternatives for physics:** Jolt, Havok, cannon-es, or no engine (three-mesh-bvh plus our own code)
-- **Why this pick:** opens from a link on a phone, every change can be tested from a link, the whole game is text files that Claude can read, change and test, and it builds on what the owner already ships. Download size alone does not rule out Unity; see the measurements in the journal.
+- **Why this pick:** opens from a link on a phone, every change can be tested from a link, the whole game is text files that Claude can read, change and test, and it builds on what the owner already ships. Download size alone does not rule out Unity; see the measurements in Episode 1.
 - **Reopen the engine choice if:** the game becomes a native app-store or console game first.
 - **Reopen the physics choice if:** the collider test (step 3) shows Rapier fighting the skating code, or phones cannot hold a steady frame rate.
 - **Idea:** Claude. **Decided by:** open.
+
+## 8. Document in episodes, with a Notion copy
+
+- **Date / status:** 30 Dec 2026, decided
+- **Options:** one running journal; episodes in the repository only; episodes in Notion only; both
+- **Pick:** every milestone or feature is an episode with the same format, before and after launch. The text is written in the repository next to the code, and Notion gets the same episode with its pictures.
+- **Why:** a feature added a year from now should be as easy to look up as the first idea. The repository copy is there for every working session; the Notion copy is easier for the owner to read and organise.
+- **Watch out for:** the two copies drifting apart. Notion is updated at the end of an episode, not after every edit.
+- **Idea:** Owner (episodes and Notion), Claude (keeping both). **Decided by:** Owner asked for it on 30 Dec 2026.
