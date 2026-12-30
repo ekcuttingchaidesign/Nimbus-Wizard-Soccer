@@ -71,3 +71,21 @@ Status is one of: decided, proposed, rejected, replaced.
 - **Why:** a feature added a year from now should be as easy to look up as the first idea. The repository copy is there for every working session; the Notion copy is easier for the owner to read and organise.
 - **Watch out for:** the two copies drifting apart. Notion is updated at the end of an episode, not after every edit.
 - **Idea:** Owner (episodes and Notion), Claude (keeping both). **Decided by:** Owner asked for it on 30 Dec 2026.
+
+## 9. A run ends after 3 minutes or 3 falls
+
+- **Date / status:** 30 Dec 2026, decided for now
+- **Options:** a clock that starts at 45 seconds and grows with each basket; three lives; a fixed time and three lives together
+- **Pick:** 3 minutes or 3 lives, whichever runs out first. A fall costs a life; a missed shot does not (Claude's reading, open to correction).
+- **Why:** simple to explain, and everyone on the leaderboard had the same amount of time.
+- **Watch out for:** lives can make people play safe, and new players may be out very early.
+- **Reopen if:** testers avoid risky stunts to protect a life, or many first runs end within half a minute.
+- **Idea:** Owner. **Decided by:** Owner.
+
+## 10. Build the capsule toy before the number test
+
+- **Date / status:** 30 Dec 2026, decided
+- **Options:** number test first, as planned in Episode 1; capsule first
+- **Pick:** capsule first. The number test moves to just before the core loop.
+- **Why:** the owner expected to start there, and the scoring test does not affect how the skater moves.
+- **Idea:** Owner. **Decided by:** Owner.
