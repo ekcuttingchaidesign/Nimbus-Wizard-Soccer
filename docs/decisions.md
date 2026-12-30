@@ -101,10 +101,32 @@ Status is one of: decided, proposed, rejected, replaced.
 
 ## 12. Toys open from a plain link; Vercel comes later
 
-- **Date / status:** 30 Dec 2026, decided
+- **Date / status:** 30 Dec 2026, replaced by decision 13 the same day
 - **Options:** Vercel previews now; GitHub Pages; plain pages served straight from the public repository
 - **Pick:** each toy is a plain page with no build step, opened through raw.githack.com, a free service that shows files
   from a public repository as web pages. TypeScript, Vite and Vercel start with the core loop.
 - **Why:** nothing to set up, and the link is always the exact code in the repository.
 - **Reopen if:** the links are slow or down, or people outside the project start testing.
 - **Idea:** the owner asked whether Vercel is needed yet; Claude picked the way. **Decided by:** Claude, open to correction.
+
+## 13. Toys open as private Claude artifacts
+
+- **Date / status:** 30 Dec 2026, decided. Replaces decision 12.
+- **Options:** raw.githack.com; Vercel previews; GitHub Pages; Claude artifacts
+- **Pick:** each toy is published as an artifact, a web page on claude.ai that only the owner can open until they share it.
+  The files are the same plain pages kept in `prototypes/`. TypeScript, Vite and Vercel still start with the core loop.
+- **Why:** raw.githack.com refused our check with a 403, and we do not hand over a link we could not open. An artifact
+  needs no setup, opens on the owner's phone, and could be checked first.
+- **Reopen if:** a toy needs a server, or testers outside the project cannot open the link.
+- **Idea:** Claude. **Decided by:** Claude, open to correction.
+
+## 14. The skater's stand-in is a capsule that is held upright
+
+- **Date / status:** 30 Dec 2026, proposed; waiting for the owner to play with it
+- **Options:** box; ball; capsule
+- **Pick:** a capsule, 1.8 m tall and 0.7 m wide, that cannot tip over on its own. Leaning and falling are added later as
+  something we choose, not something that happens by accident.
+- **Why:** it was the only shape that got through every time: 300 of 300 runs. The box depended on luck and the ball was
+  too wide for the gate. See [Episode 3](episodes/03-capsule-toy.md).
+- **Reopen if:** the steering or jump toy feels wrong because of the shape, for example when landing on an edge.
+- **Idea:** the owner brought up the capsule after reading about it. **Decided by:** open.

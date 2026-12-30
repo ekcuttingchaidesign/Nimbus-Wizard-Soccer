@@ -32,5 +32,8 @@ Keep each part short enough to write in a few minutes. Notes must not outgrow th
 
 - Agree what a step is and why before building it. Take tiny steps, one question each.
 - Fun is the gate. Only people playing can judge it, not a test script.
+- Toys in `prototypes/` are plain pages without a build step. Publish each as a private Claude artifact so the owner can play
+  it on a phone, and republish the same artifact after a change. Its link goes in Notion, not here.
+- Measure physics over many runs from slightly different starts. One run can be luck.
 - Explain each game-design or engine term in plain words the first time it appears.
 - This repository is public. Keep private numbers, account details and personal information out of it.

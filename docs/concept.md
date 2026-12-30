@@ -19,7 +19,6 @@ Skate through a park, build up points with stunts, and turn them into a score by
 - Stunts add waiting points. A basket multiplies them by the number of baskets in a row (x1, x2, x3) and turns
   them into score.
 - A missed shot loses the waiting points. A fall loses them too, costs a life and puts the multiplier back to x1.
- 
 - After a basket that hoop closes and another lights up. Repeating a stunt is worth half.
 
 ![One run](media/02-one-run.png)
