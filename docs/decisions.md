@@ -1,0 +1,64 @@
+# Decisions
+
+Newest at the bottom. "Owner" is the designer who runs the project; "Claude" is the AI working with them.
+Status is one of: decided, proposed, rejected, replaced.
+
+## 1. Combine skateboarding and basketball
+
+- **Date / status:** 29 Dec 2026, decided
+- **Options:** Quidditch-style game; skateboarding + basketball; pitthu; carrom + kushti; one player as a whole team
+- **Pick:** skateboarding + basketball
+- **Why:** two actions people understand at a glance, and doing both at once is the fun. Quidditch was dropped as the fixed idea by the owner; it also carries trademark risk.
+- **Idea:** Owner. **Decided by:** Owner.
+
+## 2. A run is long and builds a high score
+
+- **Date / status:** 29 Dec 2026, decided
+- **Options:** do one trick and share it; stay in a run and keep building score
+- **Pick:** stay and build, then share the score and climb leaderboards
+- **Why:** the owner read the first pitch as "one trick, then share" and said players must want to stay.
+- **Idea:** Owner. **Decided by:** Owner.
+
+## 3. No blocker under the hoop
+
+- **Date / status:** 29 Dec 2026, rejected
+- **Idea:** an uncle under the hoop remembers your last tricks and blocks repeats, so players must vary them.
+- **Tested with:** a clickable demo, `prototypes/00-uncle-rule/`
+- **Why rejected:** it is a different game from the owner's vision, which is a skate park where stunt x basket makes the score.
+- **What survived:** the uncle himself, as a playable skater (decision 4).
+- **Idea:** Claude. **Decided by:** Owner.
+
+## 4. Skaters who break the skater image
+
+- **Date / status:** 29 Dec 2026, decided in principle
+- **Pick:** start as a cool skater in a hoodie, unlock people nobody expects on a board: an uncle in a lungi, an auto driver, a house help.
+- **Why:** the contrast is the joke, and it makes the game recognisable in one screenshot.
+- **Open points raised by Claude, not yet decided:** unlock the uncle in the first minute; equal power for all so leaderboards stay fair; the humour comes from how well they skate, never from their job.
+- **Idea:** Owner. **Decided by:** Owner.
+
+## 5. Core loop: bank stunts with a basket, then the hoop moves
+
+- **Date / status:** 29 Dec 2026, proposed; to be proven by playing
+- **Pick:** stunts add pending points. A basket multiplies them (x1, x2, x3 for baskets in a row without falling) and turns them into score. A miss loses the pending points; a fall also resets the multiplier. After a basket that hoop closes and another one lights up elsewhere. A repeated stunt is worth half.
+- **Why:** with multiplication, stunts alone or baskets alone score nothing, so players need both. A moving target changes the route, and the route changes the stunts.
+- **Controls to try first:** one thumb. The skater keeps rolling; steer on the ground, swipe for a stunt in the air, tap to shoot.
+- **Still open:** how a run ends (a clock that baskets extend is the current favourite).
+- **Idea:** stunt x basket from Owner, loop details from Claude. **Decided by:** open.
+
+## 6. Document everything from day one
+
+- **Date / status:** 30 Dec 2026, decided
+- **Pick:** record process, problems, fixes and decisions for every step. The case study is not written now.
+- **Why:** the project may become a portfolio case study, and reasons are forgotten quickly.
+- **Idea:** Owner. **Decided by:** Owner.
+
+## 7. Tech stack
+
+- **Date / status:** 30 Dec 2026, proposed; waiting for the owner
+- **Pick:** TypeScript, Vite and three.js for the game, Rapier for collisions and the loose ball, our own code for skating feel and shot aim, Blender to glTF for models and animation, Vercel plus Upstash Redis for leaderboards later.
+- **Alternatives for the engine:** Unity, Godot, PlayCanvas, Babylon.js
+- **Alternatives for physics:** Jolt, Havok, cannon-es, or no engine (three-mesh-bvh plus our own code)
+- **Why this pick:** opens from a link on a phone, every change can be tested from a link, the whole game is text files that Claude can read, change and test, and it builds on what the owner already ships. Download size alone does not rule out Unity; see the measurements in the journal.
+- **Reopen the engine choice if:** the game becomes a native app-store or console game first.
+- **Reopen the physics choice if:** the collider test (step 3) shows Rapier fighting the skating code, or phones cannot hold a steady frame rate.
+- **Idea:** Claude. **Decided by:** open.

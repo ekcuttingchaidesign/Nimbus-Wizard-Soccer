@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uncle aur hoop</title>
+<meta name="claude:search" content="An illustrated Hinglish explainer of a skateboard and basketball game idea. Tap one of four tricks and watch a skater jump off a ramp and shoot at a hoop, while an uncle under it blocks any trick he remembers. Bright yellow page with a cartoon housing society scene. Also called a game rule demo, a concept explainer or a basketball hoop explained.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc928,#43112a);--ink:light-dark(#35091d,#ffe7a6);--band:light-dark(#c2224f,#7d1637);--on:#fff3d6;--card:light-dark(#fff3d6,#5d1c3b);--blue:light-dark(#1d49d8,#8fb0ff);--sky1:light-dark(#4cc4d9,#233a86);--sky2:light-dark(#c8f2e4,#d9678a);--disp:"Baloo 2","Trebuchet MS",sans-serif;--body:"Mukta","Segoe UI",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 var(--body);overflow-x:clip}
+section{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+section>div{max-width:1180px;margin:0 auto}
+h1,h2{font-family:var(--disp);font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:clamp(28px,4.6vw,42px)}
+p{margin:10px 0 0;max-width:62ch}
+svg{display:block;width:100%;height:auto}
+.play{display:grid;gap:16px;margin-top:18px}
+.stage{border-radius:20px;overflow:hidden;background:var(--sky1)}
+.bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;background:#35091d;color:#fff3d6;padding:10px 14px;font-weight:600}
+.bar b{font:800 22px/1 var(--disp);color:#ffc928}
+.mem{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.mem i{font-style:normal;font-size:15px;background:#fff3d6;color:#35091d;border-radius:8px;padding:2px 10px}
+.mem i.no{background:none;color:#fff3d6;outline:2px dashed #a8697f;outline-offset:-2px}
+#msg{font:600 clamp(20px,3vw,26px)/1.25 var(--disp);margin:0;min-height:2.5em}
+.btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+.btns button{text-align:left;background:var(--card);border:0;border-radius:14px;padding:12px 14px;min-height:92px;box-shadow:0 5px 0 light-dark(#d99a00,#260614)}
+.btns button:active{transform:translateY(4px);box-shadow:0 1px 0 light-dark(#d99a00,#260614)}
+.btns b{display:block;font:800 21px/1.1 var(--disp)}
+.btns span{display:block;font-size:15px;line-height:1.3;margin-top:3px}
+.btns .kn{background:#c2224f;color:#fff3d6}
+.btns button:disabled{cursor:default}
+#again{font:800 20px/1 var(--disp);background:var(--blue);color:light-dark(#fff,#1a0610);border:0;border-radius:14px;padding:14px 22px;min-height:48px;margin-top:14px}
+:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+.note{font-size:15px}
+.hoop{background:var(--band);color:var(--on)}
+.two{display:grid;gap:22px;align-items:center}
+.two ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+.two li b{font:800 22px/1.1 var(--disp);display:block;color:#ffc928}
+.rows{display:grid;gap:20px;margin-top:22px}
+.rows h3{font:800 21px/1.2 var(--disp);margin:0 0 8px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tiles div{background:var(--card);border-radius:12px;padding:8px 4px 10px;text-align:center;font-weight:700;font-size:15px;line-height:1.15}
+.tiles svg{width:min(100%,92px);margin:0 auto}
+.dull div:nth-child(n+2){opacity:.62}
+@media(max-width:600px){.mem{width:100%}.mem span{flex-basis:100%}}
+@media(min-width:900px){.play{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:start}.two{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px}.rows{grid-template-columns:1fr 1fr;gap:40px}}
+</style>
+</head>
+<body>
+<section><div>
+  <h1>Uncle ko chakma do, ball hoop mein daalo</h1>
+  <p>Hoop ke neeche ek uncle khade hain. Jo trick woh dekh chuke hain, use pakad lete hain. Neeche trick dabao aur dekho.</p>
+  <div class="play">
+    <div class="stage">
+      <div class="bar"><span>Score <b id="sc">0</b></span><span id="lv"></span><span class="mem" id="mem"></span></div>
+      <svg id="sv" viewBox="0 0 480 420" role="img" aria-label="Society ka compound: left mein skateboard wala khiladi aur ramp, right mein hoop aur uske neeche uncle">
+        <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
+        <linearGradient id="rmp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f6bff"/><stop offset="1" stop-color="#1d3fc0"/></linearGradient>
+        <pattern id="lun" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#2f7fd0"/><path d="M0 3h12M3 0v12" stroke="#fff" stroke-width="2" opacity=".75"/></pattern>
+        <g id="ball"><circle r="12" fill="#f47b20"/><path d="M-12 0h24M0-12v24M-8-9q7 9 0 18M8-9q-7 9 0 18" fill="none" stroke="#7a2b06" stroke-width="1.8"/></g></defs>
+        <rect width="480" height="420" fill="url(#sky)"/>
+        <g fill="#f6b9a0"><path d="M0 150h62v230H0zM188 120h74v260h-74zM404 104h76v276h-76z"/><path d="M204 100h30v20h-30z"/></g>
+        <path d="M44 92h152v288H44z" fill="#ef7159"/><path d="M168 92h28v288h-28z" fill="#cf4f43"/>
+        <path d="M70 62h48v30H70z" fill="#35091d"/><path d="M104 62h14v30h-14z" fill="#1d0410"/><path d="M36 86h168v10H36z" fill="#a92f3b"/>
+        <g fill="#ffe08a"><path d="M62 116h28v34H62zM106 116h28v34h-28zM62 176h28v34H62z"/></g><g fill="#7a2036"><path d="M106 176h28v34h-28zM62 236h28v34H62zM106 236h28v34h-28z"/></g>
+        <path d="M56 150h40v6H56zM100 150h40v6h-40zM56 210h40v6H56zM100 210h40v6h-40z" fill="#fff3d6"/>
+        <path d="M0 316h480v64H0z" fill="#fff0c9"/><path d="M0 316h480v9H0z" fill="#e8a63a"/>
+        <path d="M0 376h480v44H0z" fill="#8f3a4c"/><path d="M0 376h480v5H0z" fill="#b8566a"/>
+        <path d="M446 384V150" stroke="#35091d" stroke-width="10"/><path d="M446 176h-22" stroke="#35091d" stroke-width="7"/>
+        <path d="M416 118h12v84h-12z" fill="#fff"/><path d="M424 118h4v84h-4z" fill="#c9d3df"/><path d="M416 160h5v28h-5z" fill="#c2224f"/>
+        <path d="M60 384Q140 382 165 285h12v99z" fill="url(#rmp)"/><path d="M60 384Q140 382 165 285" fill="none" stroke="#fff3d6" stroke-width="5" stroke-linecap="round"/>
+        <ellipse id="rs" cx="40" cy="386" rx="32" ry="5" fill="#35091d" opacity=".35"/><ellipse id="us" cx="372" cy="388" rx="36" ry="6" fill="#35091d" opacity=".35"/>
+        <g id="un"><g id="ub">
+          <path d="M-13-6v-28M13-6v-28" stroke="#a5643c" stroke-width="10"/><path d="M-24-3h17M4-3h17" stroke="#35091d" stroke-width="7" stroke-linecap="round"/>
+          <path d="M-25-62h50l5 42q-30 9-60 0z" fill="url(#lun)"/><path d="M12-62h13l5 42q-9 4-18 5z" fill="#0b2c66" opacity=".35"/>
+          <path d="M-22-104q22-10 44 0l6 32q-2 16-28 16t-28-16z" fill="#fff"/><path d="M10-107l12 3 6 32q-1 9-12 13z" fill="#cfd8e6"/>
+          <g id="a0" stroke="#a5643c" stroke-width="10" stroke-linecap="round" fill="none"><path d="M-22-98l-12 22 16 10"/><path d="M22-98l13 22-14 12"/></g>
+          <g id="a1" stroke="#a5643c" stroke-width="10" stroke-linecap="round" fill="none"><path d="M-20-100l-14-34M20-100l6-36"/><path d="M-35-137v-7M27-139v-7" stroke-width="14"/></g>
+          <circle cy="-124" r="20" fill="#b87246"/><path d="M8-142a20 20 0 0 1 0 36q8-18 0-36z" fill="#8f5230"/>
+          <path d="M-18-134q-6 4-3 14M18-134q6 4 3 14" stroke="#e9e4da" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <path d="M-15-112q9-8 14-1 5-7 14 1-8 6-14 1-6 5-14-1z" fill="#35091d"/>
+          <g fill="#fff" stroke="#35091d" stroke-width="2"><circle cx="-9" cy="-126" r="6"/><circle cx="7" cy="-126" r="6"/></g>
+          <g id="ey" fill="#35091d"><circle cx="-11" cy="-126" r="2.6"/><circle cx="5" cy="-126" r="2.6"/></g>
+          <g id="ex" stroke="#35091d" stroke-width="2"><path d="M-12-129l6 6M-6-129l-6 6M4-129l6 6M10-129l-6 6"/></g>
+          <use id="ubl" href="#ball" x="-34" y="-74"/>
+        </g></g>
+        <g id="rd"><g id="ri">
+          <g id="bd"><rect id="bk" x="-30" y="-11" width="60" height="7" rx="3.5" fill="#c2224f"/><circle cx="-18" cy="-3" r="4" fill="#35091d"/><circle cx="18" cy="-3" r="4" fill="#35091d"/></g>
+          <g id="bo"><path d="M-13-13L-6-36l6-6 9 8 5 21" fill="none" stroke="#1d3fc0" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/><path d="M-17-13h9M10-13h10" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+          <path d="M0-44l3-22" stroke="#ffc928" stroke-width="20" stroke-linecap="round"/><path d="M-2-64l-20 12" stroke="#c98357" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="6" cy="-88" r="13" fill="#c98357"/><path d="M-8-88a14 14 0 0 1 27-5l7 2-1 4-15-1z" fill="#c2224f"/><circle cx="12" cy="-86" r="2" fill="#35091d"/>
+          <path d="M6-64l20-8" stroke="#c98357" stroke-width="7" stroke-linecap="round"/><use id="hb" href="#ball" x="34" y="-80"/></g>
+        </g></g>
+        <use id="fb" href="#ball"/>
+        <g id="net"><path d="M368 188l7 30h28l9-30M378 188l6 30M390 188v30M401 188l-6 30M371 201h38" fill="none" stroke="#fff" stroke-width="2.4"/><ellipse cx="390" cy="187" rx="25" ry="5" fill="none" stroke="#ff5a1f" stroke-width="6"/></g>
+        <g id="st" fill="#ffc928" stroke="#35091d" stroke-width="1.5"><path id="s1" d="M0-10l3 7 7 0-5 5 2 7-7-4-7 4 2-7-5-5 7 0z"/><path id="s2" d="M0-10l3 7 7 0-5 5 2 7-7-4-7 4 2-7-5-5 7 0z"/></g>
+        <g id="lb" font-family="Baloo 2, sans-serif" font-weight="800" font-size="21" fill="#35091d">
+          <g fill="#fff3d6"><rect x="272" y="138" width="70" height="30" rx="8"/><rect x="14" y="254" width="54" height="30" rx="8"/><rect x="262" y="272" width="72" height="30" rx="8"/></g>
+          <path d="M342 158l20 20M334 288l12 0" stroke="#35091d" stroke-width="3"/>
+          <text x="307" y="160" text-anchor="middle">Hoop</text><text x="41" y="276" text-anchor="middle">Tum</text><text x="298" y="294" text-anchor="middle">Uncle</text><text x="146" y="373" text-anchor="middle" fill="#fff" font-size="17">Ramp</text>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <p id="msg" aria-live="polite">Pehle Backflip dabao.</p>
+      <div class="btns" id="bt"></div>
+      <button id="again" type="button" hidden>Phir se khelo</button>
+      <p class="note">Yeh sirf rule samjhane ke liye hai. Asli game mein trick swipe se hogi aur sochne ka time bahut kam milega.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="hoop"><div class="two">
+  <svg viewBox="0 0 400 300" role="img" aria-label="Basketball hoop: safed board pe laga laal gol ring, uske neeche jaali, aur upar se andar aati ball">
+    <path d="M70 14h260v170H70z" fill="#fff"/><path d="M300 14h30v170h-30z" fill="#d5dde8"/><path d="M70 14h260v170H70z" fill="none" stroke="#35091d" stroke-width="8"/><path d="M150 82h100v74H150z" fill="none" stroke="#c2224f" stroke-width="7"/>
+    <path d="M184 156h32v22h-32z" fill="#35091d"/><path d="M128 190l24 88h96l24-88M160 190l18 88M200 190v88M240 190l-18 88M136 220h128M145 250h110" fill="none" stroke="#fff" stroke-width="5"/>
+    <ellipse cx="200" cy="188" rx="74" ry="16" fill="none" stroke="#ff5a1f" stroke-width="13"/>
+    <path d="M52 150Q90 20 190 66" fill="none" stroke="#ffc928" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round"/>
+    <g transform="translate(200 106) scale(2.9)"><circle r="12" fill="#f47b20"/><path d="M-12 0h24M0-12v24M-8-9q7 9 0 18M8-9q-7 9 0 18" fill="none" stroke="#7a2b06" stroke-width="1.6"/></g>
+  </svg>
+  <div><h2>Hoop matlab basketball ka goal</h2>
+    <p>Ek oonche khambe pe laga lohe ka gol ring. Ball upar se is ring ke andar gayi, toh point mila. Isi ko basket karna kehte hain.</p>
+    <ul><li><b>Football mein goal post, basketball mein hoop</b>Kaam dono ka ek hi hai: ball andar daalo, point lo.</li>
+    <li><b>Peeche ka safed board</b>Ball isse takrakar bhi ring mein gir sakti hai.</li></ul></div>
+</div></section>
+
+<section><div>
+  <h2>Uncle ki zaroorat kyun hai</h2>
+  <p>Cricket mein ek hi ball baar baar daaloge toh batsman samajh jaata hai aur maar deta hai. Uncle wahi batsman hain. Unki wajah se tumhe har baar kuch naya karna padta hai.</p>
+  <div class="rows">
+    <div><h3>Bina uncle ke: sabse aasan trick, baar baar</h3><div class="tiles dull" id="r0"></div></div>
+    <div><h3>Uncle ke saath: har baar nayi trick</h3><div class="tiles" id="r1"></div></div>
+  </div>
+  <p><strong>Teen baar pakde gaye, toh uncle ball lekar chale jaate hain.</strong> Game khatam, score leaderboard pe.</p>
+</div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),at=(i,t)=>$(i).setAttribute('transform',t),vis=(i,v)=>$(i).style.display=v?'':'none';
+const T=[['Backflip','Peeche ki taraf gulaati'],['Superman','Hawa mein let jaana'],['Chakkar','Lattu ki tarah ghoomna'],['Board flip','Sirf board ghoomta hai']];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let mem=[],cap=2,score=0,left=3,busy=false,step=0;
+const c01=x=>Math.max(0,Math.min(1,x)),mix=(a,b,e)=>a+(b-a)*e,ease=x=>x<.5?2*x*x:1-2*(1-x)*(1-x);
+
+function pose(k,e){ // e: 0..1 through the trick
+  const b=Math.sin(Math.PI*e);let r='',bo='',bd='',under=false;
+  if(k===0)r=`rotate(${-360*ease(e)} 0 -46)`;
+  if(k===1){bo=`translate(0 ${-6*b}) rotate(${78*b} 0 -44)`;bd=`translate(${-46*b} ${-34*b}) rotate(${-14*b})`}
+  if(k===2)r=`scale(${Math.cos(4*Math.PI*ease(e)).toFixed(3)} 1)`;
+  if(k===3){const c=Math.cos(6*Math.PI*ease(e));bo=`translate(0 ${-20*b})`;bd=`translate(0 -7) scale(1 ${c.toFixed(3)}) translate(0 7)`;under=c<0}
+  at('ri',r);at('bo',bo);at('bd',bd);$('bk').setAttribute('fill',under?'#ffc928':'#c2224f');
+}
+function rest(){at('rd','translate(40 384)');pose(9,0);at('un','translate(372 386)');at('ub','');vis('a0',1);vis('a1',0);vis('ey',1);vis('ex',0);vis('ubl',0);vis('hb',1);vis('fb',0);vis('st',0);$('rs').setAttribute('cx',40);$('us').setAttribute('cx',372)}
+function frame(ms,k,known){
+  let x,y,a=0;const air=c01((ms-650)/1150);
+  if(ms<300)[x,y]=[mix(40,60,ms/300),384];
+  else if(ms<650){const u=(ms-300)/350,v=1-u;x=v*v*60+2*v*u*140+u*u*165;y=v*v*384+2*v*u*382+u*u*285;a=-Math.atan2(2*v*2+2*u*97,2*v*80+2*u*25)*57.3*.8}
+  else if(ms<1800){x=mix(165,236,air);y=285-4*165*air*(1-air)*1.06+99*air*air;a=mix(-60,0,c01(air*4))}
+  else if(ms<2500)[x,y]=[236,384];else [x,y]=[mix(236,40,ease(c01((ms-2500)/600))),384];
+  at('rd',`translate(${x} ${y}) rotate(${a})`);$('rs').setAttribute('cx',x);
+  pose(k,ms>=650&&ms<1800?c01((air-.06)/.46):0);
+  const go=1290,f=c01((ms-go)/520);vis('hb',ms<go);vis('fb',ms>=go);
+  if(ms>=go){let bx,by,s=(ms-go);
+    if(known){if(s<330){const e=s/330;bx=mix(238,326,e);by=mix(63,118,e)-14*Math.sin(Math.PI*e)}else{const e=c01((s-330)/700);bx=mix(326,205,e);by=e<.6?mix(120,372,(e/.6)**2):372-46*Math.sin(Math.PI*(e-.6)/.4)}}
+    else if(s<520){bx=mix(238,390,f);by=mix(63,180,f)-58*Math.sin(Math.PI*f)}
+    else{const e=c01((s-520)/420);bx=mix(390,398,e);by=mix(180,372,e*e)}
+    at('fb',`translate(${bx} ${by}) rotate(${s*.5})`)}
+  const u=c01((ms-1230)/800);
+  if(known){vis('a0',u<=0||u>=1);vis('a1',u>0&&u<1);at('un',`translate(${372-14*Math.sin(Math.PI*u)} ${386-126*Math.sin(Math.PI*u)})`)}
+  else{const fall=c01((ms-1450)/380);vis('a0',ms<1300);vis('a1',ms>=1300);at('un',`translate(${mix(372,296,fall)} ${386-34*Math.sin(Math.PI*c01((ms-1230)/320))-8*fall})`);at('ub',`rotate(${82*ease(fall)})`);
+    vis('ex',fall>=1);vis('ey',fall<1);vis('st',fall>=1);at('s1',`translate(${420+10*Math.sin(ms/120)} 338)`);at('s2',`translate(${446-10*Math.sin(ms/120)} 352) scale(.8)`)}
+}
+function draw(){
+  $('sc').textContent=score;$('lv').textContent='Mauke: '+left;
+  $('mem').innerHTML='<span>Uncle ko yaad hai</span>'+Array.from({length:cap},(_,i)=>mem[i]==null?'<i class="no">khaali</i>':`<i>${T[mem[i]][0]}</i>`).join('');
+  $('bt').innerHTML=T.map((t,i)=>`<button type="button" id="t${i}" class="${mem.includes(i)?'kn':''}" ${busy||left<1?'disabled':''}><b>${t[0]}</b><span>${mem.includes(i)?'Uncle ko yaad hai, pakad lenge':t[1]}</span></button>`).join('');
+  T.forEach((t,i)=>$('t'+i).onclick=()=>go(i));$('again').hidden=left>0;
+}
+function done(k,known){
+  let m;
+  if(known){left--;m=left?`Pakde gaye! ${T[k][0]} uncle ko yaad thi. ${step<2?'Ab koi nayi trick try karo.':'Aakhri mauka bacha hai.'}`:`Teesri baar pakde gaye. Uncle ball le gaye, score ${score}.`;step=Math.max(step,2)}
+  else{score+=100;mem.push(k);let up=false;if(score===500){cap=3;up=true}while(mem.length>cap)mem.shift();
+    m=up?'Basket! Ab uncle ko 3 tricks yaad rehti hain. Aur mushkil.':step===0?`Basket! Uncle ne ${T[k][0]} pehli baar dekhi, isliye gir pade. Ab wahi dobara dabao.`:'Basket! Yeh trick uncle ko yaad nahi thi.';step=Math.max(step,1)}
+  busy=false;rest();if(left<1){vis('hb',0);vis('ubl',1)}$('msg').textContent=m;draw();if(left>0)$('t'+k).focus({preventScroll:true});else $('again').focus({preventScroll:true});
+}
+function go(k){
+  if(busy||left<1)return;busy=true;vis('lb',0);const known=mem.includes(k);$('msg').textContent=T[k][0]+'…';draw();
+  if(calm)return done(k,known);
+  const t0=performance.now();(function tick(n){const ms=n-t0;if(ms>=3100)return done(k,known);frame(Math.max(0,ms),k,known);requestAnimationFrame(tick)})(t0);
+}
+$('again').onclick=()=>{mem=[];cap=2;score=0;left=3;step=0;$('msg').textContent='Pehle Backflip dabao.';vis('lb',1);rest();draw();$('t0').focus({preventScroll:true})};
+window.__frame=frame;rest();draw();
+
+// small still pictures of each trick for the comparison rows
+const rider=k=>{pose(k,k===3?.42:k===2?.09:k===0?.42:.5);vis('hb',1);const g=$('ri').cloneNode(true);g.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));g.removeAttribute('id');pose(9,0);return `<svg viewBox="-78 -134 156 148" aria-hidden="true">${g.outerHTML}</svg>`};
+$('r0').innerHTML=[0,0,0,0].map(k=>`<div>${rider(k)}${T[k][0]}</div>`).join('');
+$('r1').innerHTML=[0,1,2,3].map(k=>`<div>${rider(k)}${T[k][0]}</div>`).join('');
+}
+</script>
+</body>
+</html>
