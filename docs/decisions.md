@@ -150,11 +150,16 @@ Status is one of: decided, proposed, rejected, replaced.
   The 3D skater gets a 3D skeleton made in Blender and is drawn by three.js.
 - **Why:** Rive's bones bend flat artwork. Rive can now show 3D, through a new part called GPU Canvas, but on the web it is
   marked experimental, someone has to write the model loader, and we found nothing about 3D skeletons.
+- **Correction, same day, after installing the Rive CLI (1.16.0):** 3D skeletons do work in Rive. Its own sample bends a 3D
+  model with a skeleton. But that sample needs about 1,300 lines of script for loading and moving the model, and draws only
+  the outlines. three.js has all of that built in. The pick stays the same, for this reason.
 - **What it costs:** about 1.1 MB more to download with scripting (`@rive-app/webgl2` 2.61.0), or 0.4 MB with the lite
   version, which showed no sign of scripting inside. Files exported on the free plan show a Rive splash screen.
 - **Scripting:** small programs in the Luau language inside the Rive file, for example to draw a new shape or react to the
   score. **Rive CLI:** builds and previews Rive files from text on a computer, so Claude can write them and the owner can
-  open the same file in the Rive editor. Both come from Rive's docs through search; we have not run them yet.
+  open the same file in the Rive editor. Tried: a jumping x2, x3 multiplier written as one text file of about 60 lines
+  (`prototypes/rive-multiplier/`, picture in `docs/media/04-rive-multiplier.png`). Not tried: showing it on top of our 3D page,
+  which needs a file exported with a Rive account.
 - **Still open, and more original:** a flat skater rigged in Rive, standing like a paper cut-out in the 3D park. It would
   need no 3D artist, but it has to survive a camera that turns and stunts that flip.
 - **Reopen if:** Rive ships its own 3D model import, or the paper cut-out test works.

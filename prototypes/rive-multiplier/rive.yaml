@@ -1,0 +1,6 @@
+name: multi
+main: main
+artboard:
+  width: 420
+  height: 420
+  background: "#DEDBD5"

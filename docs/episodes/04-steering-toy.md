@@ -30,6 +30,11 @@ under a thumb. The banks at the edge turn out to be more fun than the ramps in t
    works out the knees and elbows.
 4. The page counts how long each feel is really steered, because what people do says more than what they say.
 
+5. The owner suggested Rive for rigging and motion. We checked it on the side and wrote a small moving multiplier with it.
+   Our first answer about its 3D was partly wrong; running its samples corrected it (decision 16).
+
+![A basket multiplier made with Rive, written as text](../media/04-rive-multiplier.png)
+
 How the three feels answer a thumb that goes from the middle to full right:
 
 | Feel | Path starts to bend after | Quarter turn takes |
