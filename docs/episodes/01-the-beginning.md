@@ -91,7 +91,7 @@ text, and every test is a link that opens on a phone.
 
 | Problem | Fix |
 |---|---|
-| Three rounds of text did not make the blocker rule clear. | One small demo did, and the idea could be rejected the same day. From now on, show a rule instead of describing it. |
+| Two text explanations did not make the blocker rule clear. | One small demo did, and the idea could be rejected the same day. From now on, show a rule instead of describing it. |
 | The first pitch sounded like a one-trick game. | The long scoring run is now the main mode. Sharing comes after it. |
 | X could not be opened from the working environment. | The thread was read through search results and articles. Not every post was seen, and the video was not watched. |
 | Rapier's [docs](https://rapier.rs/docs/user_guides/javascript/determinism/) and package notes disagree on whether results match on every machine. | Use `@dimforge/rapier3d-deterministic` (0.86 MB) and test it before relying on it for ghosts or score checks. |
