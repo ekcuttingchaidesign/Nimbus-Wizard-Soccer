@@ -164,3 +164,36 @@ Status is one of: decided, proposed, rejected, replaced.
   need no 3D artist, but it has to survive a camera that turns and stunts that flip.
 - **Reopen if:** Rive ships its own 3D model import, or the paper cut-out test works.
 - **Idea:** Owner (Rive), Claude (where to use it, and the paper cut-out). **Decided by:** open.
+
+## 17. Smooth steering is the starting point
+
+- **Date / status:** 30 Dec 2026, decided
+- **Options:** Tight, Smooth, Heavy ([Episode 4](episodes/04-steering-toy.md))
+- **Pick:** Smooth, with the values it had in the toy. The path starts to bend after 0.25 s and a quarter turn takes 0.97 s.
+- **Why:** the owner played and liked it best.
+- **Reopen if:** other players find it late or slippery, or landing a jump feels wrong with it.
+- **Idea:** Claude (the three feels). **Decided by:** Owner.
+
+## 18. The 20 mechanics are a menu, not a checklist
+
+- **Date / status:** 30 Dec 2026, proposed
+- **Where it comes from:** the owner shared a post by @gognaa with 20 mechanics that make games fun and asked if we follow
+  them. We could not open the post. The 20 names came from a web search; how each one fits our game is our own reading.
+- **Options:** put in all 20; use none; pick the ones that serve "one more stunt, or shoot now?"
+- **Pick:** the third. This checks our rules on paper. No toy has points yet, so none of it has been played.
+
+| Where we stand | Mechanics |
+| --- | --- |
+| Already in our rules (5) | Risk and Reward, Press Your Luck, The Combo Meter, Tension and Release, Synergy (stunts x baskets) |
+| Missing, and the first version needs them (5) | Perfect Timing, Telegraphed Danger, Instant Retry, So Close, The Comeback |
+| Later (6) | Race Your Ghost, The Hidden Shortcut, The Power Spike, The Surprise Reward, One Resource Two Uses, Systems That Collide |
+| Not for this game (4) | Pick One of Three, Hard Counters, The Closing Space, Tools That Open the World |
+
+- **First use, in the jump toy:** a clean landing gives speed (Perfect Timing), a mark on the ground shows where you will
+  land (Telegraphed Danger), and a fall puts you back on the board in under a second (Instant Retry).
+- **Limits:** "So Close" only shows what really happened, never a faked near miss. "The Surprise Reward" never touches the
+  score, or the leaderboard is luck.
+- **Weakest spot it showed:** a fall late in a run takes the points and the multiplier, and then there is no reason to go on.
+  To solve in the number test.
+- **Reopen if:** a playtest shows people stop for a reason one of the skipped mechanics would fix.
+- **Idea:** Owner (the list), Claude (the sorting). **Decided by:** open.

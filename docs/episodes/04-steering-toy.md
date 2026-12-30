@@ -1,9 +1,9 @@
 # Episode 4: The steering toy
 
-- **Dates:** 30 Dec 2026 to now
-- **Status:** in progress (built and checked; waiting for the owner to play)
+- **Dates:** 30 Dec 2026
+- **Status:** done
 - **Question:** does it feel good just to roll around, with no score and no stunts?
-- **Answer:** filled in at the end
+- **Answer:** good enough to build on. The owner liked Smooth best.
 
 ## The plan
 
@@ -63,10 +63,15 @@ How the three feels answer a thumb that goes from the middle to full right:
 | No. | Decision | Status |
 | --- | --- | --- |
 | 16 | Rive for the flat 2D layer, not for the 3D skater | Proposed |
+| 17 | Smooth steering is the starting point | Decided |
+| 18 | The 20 mechanics are a menu, not a checklist | Proposed |
 
 ## What we learned
 
-Filled in after playing.
+- The guess that the owner picks Smooth was right. It is weak proof: one person, and our closing question offered Smooth
+  as its first answer. The other parts of the guess, such as banks being more fun than ramps, were not answered.
+- The owner sent no changed numbers, so Smooth keeps its own values.
+- Next time, ask which feel was best without naming one.
 
 New words:
 
