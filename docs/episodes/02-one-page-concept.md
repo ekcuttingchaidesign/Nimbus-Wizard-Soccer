@@ -1,9 +1,10 @@
 # Episode 2: The one-page concept
 
-- **Dates:** 30 Dec 2026 to now
-- **Status:** in progress (waiting for the owner to read the page)
+- **Dates:** 30 Dec 2026
+- **Status:** done
 - **Question:** what are we making, and what are we not making?
-- **Answer:** filled in at the end
+- **Answer:** one park, two skaters and a 3-minute run where baskets multiply stunts. No live multiplayer at first. It is
+  all on [the concept page](../concept.md).
 
 ## The plan
 
@@ -23,6 +24,7 @@ all leaving out live multiplayer, because a multiplayer mode was part of the fir
 2. The owner asked whether the capsule collider comes first. It is now the first thing we build. The number test moves
    to just before the core loop, because it only checks the scoring and nothing in the capsule toy depends on it.
 3. Claude wrote [the concept page](../concept.md).
+4. The owner read it and agreed to it without changes.
 
 ![One run](../media/02-one-run.png)
 
@@ -40,10 +42,12 @@ all leaving out live multiplayer, because a multiplayer mode was part of the fir
 |---|---|---|
 | 9 | A run ends after 3 minutes or 3 falls | Decided for now |
 | 10 | Build the capsule toy before the number test | Decided |
+| 11 | The concept page is what we build first | Decided |
 
 ## What we learned
 
-Filled in at the end.
+- The guess was wrong. Leaving out live multiplayer caused no discussion; it was pointed out and accepted.
+- Agreeing on paper is easy. The page still has to survive being played.
 
 **New words**
 

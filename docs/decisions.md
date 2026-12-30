@@ -38,7 +38,7 @@ Status is one of: decided, proposed, rejected, replaced.
 
 ## 5. Core loop: bank stunts with a basket, then the hoop moves
 
-- **Date / status:** 29 Dec 2026, proposed; to be proven by playing
+- **Date / status:** 29 Dec 2026, proposed; accepted on 30 Dec 2026 as the version to test (decision 11)
 - **Pick:** stunts add pending points. A basket multiplies them (x1, x2, x3 for baskets in a row without falling) and turns them into score. A miss loses the pending points; a fall also resets the multiplier. After a basket that hoop closes and another one lights up elsewhere. A repeated stunt is worth half.
 - **Why:** with multiplication, stunts alone or baskets alone score nothing, so players need both. A moving target changes the route, and the route changes the stunts.
 - **Controls to try first:** one thumb. The skater keeps rolling; steer on the ground, swipe for a stunt in the air, tap to shoot.
@@ -89,3 +89,22 @@ Status is one of: decided, proposed, rejected, replaced.
 - **Pick:** capsule first. The number test moves to just before the core loop.
 - **Why:** the owner expected to start there, and the scoring test does not affect how the skater moves.
 - **Idea:** Owner. **Decided by:** Owner.
+
+## 11. The concept page is what we build first
+
+- **Date / status:** 30 Dec 2026, decided
+- **Pick:** [the concept page](concept.md) as written: 1 park, 3 hoops, 6 stunts, 2 skaters, the core loop from
+  decision 5, and no live multiplayer in the first version.
+- **Why:** small enough to finish, and the scoring game has to be fun alone before friends are added.
+- **Reopen if:** playing shows that a rule does not work, or testers ask to play together before anything else.
+- **Idea:** Claude wrote the page around the owner's idea. **Decided by:** Owner.
+
+## 12. Toys open from a plain link; Vercel comes later
+
+- **Date / status:** 30 Dec 2026, decided
+- **Options:** Vercel previews now; GitHub Pages; plain pages served straight from the public repository
+- **Pick:** each toy is a plain page with no build step, opened through raw.githack.com, a free service that shows files
+  from a public repository as web pages. TypeScript, Vite and Vercel start with the core loop.
+- **Why:** nothing to set up, and the link is always the exact code in the repository.
+- **Reopen if:** the links are slow or down, or people outside the project start testing.
+- **Idea:** the owner asked whether Vercel is needed yet; Claude picked the way. **Decided by:** Claude, open to correction.

@@ -1,13 +1,13 @@
 # The concept on one page
 
 A new idea is checked against this page. If it does not fit, it waits or this page changes on purpose.
-Items marked **(proposed)** come from Claude and are not agreed yet.
+The owner agreed to it on 30 Dec 2026. The rules of a run are what we test first, not proven yet.
 
 ## The game in one line
 
 Skate through a park, build up points with stunts, and turn them into a score by putting the ball in a hoop.
 
-## Three things every idea must respect (proposed)
+## Three things every idea must respect
 
 1. **One more stunt, or shoot now?** That question should come up every few seconds.
 2. **Nobody expects this skater.** The person on the board is the joke and the picture people share.
@@ -17,20 +17,20 @@ Skate through a park, build up points with stunts, and turn them into a score by
 
 - A run ends after **3 minutes or 3 falls**, whichever comes first.
 - Stunts add waiting points. A basket multiplies them by the number of baskets in a row (x1, x2, x3) and turns
-  them into score. **(proposed)**
+  them into score.
 - A missed shot loses the waiting points. A fall loses them too, costs a life and puts the multiplier back to x1.
-  **(proposed)**
-- After a basket that hoop closes and another lights up. Repeating a stunt is worth half. **(proposed)**
+ 
+- After a basket that hoop closes and another lights up. Repeating a stunt is worth half.
 
 ![One run](media/02-one-run.png)
 
-## In the first version (proposed)
+## In the first version
 
 - 1 park, 3 hoops, 6 stunts
 - 2 skaters: the one in a hoodie, and the uncle in a lungi
 - A leaderboard and a link to share a score
 
-## Not in the first version (proposed)
+## Not in the first version
 
 - Playing live with others. Later, a friend gets a link and tries to beat your run.
 - More parks, a shop, a story
