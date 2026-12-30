@@ -122,14 +122,14 @@ Status is one of: decided, proposed, rejected, replaced.
 
 ## 14. The skater's stand-in is a capsule that is held upright
 
-- **Date / status:** 30 Dec 2026, proposed; waiting for the owner to play with it
+- **Date / status:** 30 Dec 2026, decided
 - **Options:** box; ball; capsule
 - **Pick:** a capsule, 1.8 m tall and 0.7 m wide, that cannot tip over on its own. Leaning and falling are added later as
   something we choose, not something that happens by accident.
 - **Why:** it was the only shape that got through every time: 300 of 300 runs. The box depended on luck and the ball was
   too wide for the gate. See [Episode 3](episodes/03-capsule-toy.md).
 - **Reopen if:** the steering or jump toy feels wrong because of the shape, for example when landing on an edge.
-- **Idea:** the owner brought up the capsule after reading about it. **Decided by:** open.
+- **Idea:** the owner brought up the capsule after reading about it. **Decided by:** Owner.
 
 ## 15. Shopify's skate game is the quality bar
 
@@ -141,3 +141,21 @@ Status is one of: decided, proposed, rejected, replaced.
   animation. We have no 3D artist yet. Who makes our skaters is open, and it is the biggest risk to this goal.
 - **When it is tested:** in the vertical slice, on one skater and one corner of the park.
 - **Idea:** Owner. **Decided by:** Owner.
+
+## 16. Rive for the flat 2D layer, not for the 3D skater
+
+- **Date / status:** 30 Dec 2026, proposed
+- **Options:** Rive for everything that moves; Rive for the 2D layer only; no Rive
+- **Pick:** Rive draws what is flat: score pops, the multiplier, the waiting points, menus, skater cards, the share card.
+  The 3D skater gets a 3D skeleton made in Blender and is drawn by three.js.
+- **Why:** Rive's bones bend flat artwork. Rive can now show 3D, through a new part called GPU Canvas, but on the web it is
+  marked experimental, someone has to write the model loader, and we found nothing about 3D skeletons.
+- **What it costs:** about 1.1 MB more to download with scripting (`@rive-app/webgl2` 2.61.0), or 0.4 MB with the lite
+  version, which showed no sign of scripting inside. Files exported on the free plan show a Rive splash screen.
+- **Scripting:** small programs in the Luau language inside the Rive file, for example to draw a new shape or react to the
+  score. **Rive CLI:** builds and previews Rive files from text on a computer, so Claude can write them and the owner can
+  open the same file in the Rive editor. Both come from Rive's docs through search; we have not run them yet.
+- **Still open, and more original:** a flat skater rigged in Rive, standing like a paper cut-out in the 3D park. It would
+  need no 3D artist, but it has to survive a camera that turns and stunts that flip.
+- **Reopen if:** Rive ships its own 3D model import, or the paper cut-out test works.
+- **Idea:** Owner (Rive), Claude (where to use it, and the paper cut-out). **Decided by:** open.

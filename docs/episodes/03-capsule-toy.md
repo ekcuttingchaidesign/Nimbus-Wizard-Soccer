@@ -1,9 +1,9 @@
 # Episode 3: The capsule toy
 
-- **Dates:** 30 Dec 2026 to now
-- **Status:** in progress (measured; waiting for the owner to play)
+- **Dates:** 30 Dec 2026
+- **Status:** done
 - **Question:** which invisible shape should stand in for the skater: a box, a ball or a capsule?
-- **Answer so far:** the capsule. It got through in 300 of 300 runs.
+- **Answer:** the capsule, held upright. It got through in 300 of 300 runs.
 
 ## The plan
 
@@ -79,7 +79,7 @@ there 100 times out of 100. On the ramp it stayed a matter of luck however often
 |---|---|---|
 | 12 | Toys open from a plain link (raw.githack.com) | Replaced by 13 |
 | 13 | Toys open as private Claude artifacts | Decided |
-| 14 | The skater's stand-in is a capsule that is held upright | Proposed |
+| 14 | The skater's stand-in is a capsule that is held upright | Decided |
 | 15 | Shopify's skate game is the quality bar | Decided |
 
 ## What we learned
