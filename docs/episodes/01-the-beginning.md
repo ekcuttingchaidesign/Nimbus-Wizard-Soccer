@@ -1,9 +1,10 @@
 # Episode 1: The beginning
 
-- **Dates:** 29 Dec 2026 to now
-- **Status:** in progress (the tech stack is waiting for the owner)
+- **Dates:** 29 to 30 Dec 2026
+- **Status:** done
 - **Question:** what is the next game after Hitman Cricket, and how will we build it?
-- **Answer so far:** a skate park game where stunts and baskets multiply into a high score.
+- **Answer:** a skate park game where stunts and baskets multiply into a high score, built for the browser with three.js
+  and Rapier, in small steps that each have to prove themselves. Whether it is fun is still unproven.
 
 ## The plan
 
@@ -46,7 +47,7 @@ Gate at step 4: at least 6 of 10 people replay on their own, or we do not go fur
    expects on a board.
 7. Claude proposed the core loop below. It still has to be proven by playing.
 8. The owner asked for the real game-development process, and for everything to be documented.
-9. We compared engines and physics libraries.
+9. We compared engines and physics libraries, and the owner chose three.js + Rapier.
 
 | A new trick scores | A repeated trick gets caught |
 |---|---|
@@ -108,7 +109,7 @@ Full entries with options and reasons are in [decisions.md](../decisions.md).
 | 4 | Skaters who break the skater image | Decided |
 | 5 | Core loop: bank stunts with a basket, then the hoop moves | Proposed |
 | 6 | Document everything from day one | Decided |
-| 7 | three.js + Rapier, not Unity or Godot | Proposed |
+| 7 | three.js + Rapier, not Unity or Godot | Decided |
 | 8 | Document in episodes, with a Notion copy | Decided |
 
 ## What we learned

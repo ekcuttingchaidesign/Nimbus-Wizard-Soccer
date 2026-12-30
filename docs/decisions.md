@@ -54,14 +54,14 @@ Status is one of: decided, proposed, rejected, replaced.
 
 ## 7. Tech stack
 
-- **Date / status:** 30 Dec 2026, proposed; waiting for the owner
+- **Date / status:** 30 Dec 2026, decided
 - **Pick:** TypeScript, Vite and three.js for the game, Rapier for collisions and the loose ball, our own code for skating feel and shot aim, Blender to glTF for models and animation, Vercel plus Upstash Redis for leaderboards later.
 - **Alternatives for the engine:** Unity, Godot, PlayCanvas, Babylon.js
 - **Alternatives for physics:** Jolt, Havok, cannon-es, or no engine (three-mesh-bvh plus our own code)
 - **Why this pick:** opens from a link on a phone, every change can be tested from a link, the whole game is text files that Claude can read, change and test, and it builds on what the owner already ships. Download size alone does not rule out Unity; see the measurements in Episode 1.
 - **Reopen the engine choice if:** the game becomes a native app-store or console game first.
 - **Reopen the physics choice if:** the collider test (step 3) shows Rapier fighting the skating code, or phones cannot hold a steady frame rate.
-- **Idea:** Claude. **Decided by:** open.
+- **Idea:** Claude. **Decided by:** Owner.
 
 ## 8. Document in episodes, with a Notion copy
 
